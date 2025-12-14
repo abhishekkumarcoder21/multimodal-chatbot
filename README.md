@@ -15,6 +15,7 @@ This project focuses on **persona engineering**, clean UI, and scalable architec
   * Serious Advisor 🧠
   * Study Tutor 📚
   * Motivational Coach 🔥
+  
   * Professional Assistant 👔
 
 * 🎨 **Modern UI**
