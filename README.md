@@ -1,5 +1,8 @@
 # 🤖 Multi-Persona AI Chatbot Platform
 
+
+live link - https://multimodal-chatbot-2v606lbw3.vercel.app/
+
 A modern, interactive **AI chatbot web application** that allows users to chat with different AI personalities such as **Comedy, Love, Serious, Study, Motivational, and Professional** — all from a single interface.
 
 This project focuses on **persona engineering**, clean UI, and scalable architecture rather than a basic chatbot demo.
@@ -15,7 +18,7 @@ This project focuses on **persona engineering**, clean UI, and scalable architec
   * Serious Advisor 🧠
   * Study Tutor 📚
   * Motivational Coach 🔥
-  
+
   * Professional Assistant 👔
 
 * 🎨 **Modern UI**
